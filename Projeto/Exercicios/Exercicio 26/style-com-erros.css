@@ -1,0 +1,20 @@
+body {
+    background-color #fff0f5;
+    font-family: Arial, sans-serif;
+    margin: 20px
+
+.titulo-rb {
+    colr: #ff1493;
+    text-align: center;
+}
+
+p {
+    color: #4a0026;
+    font-size: muita;
+}
+
+#bloco-rosa {
+    background-color: #ffe4e1;
+    border: 2px solid #db7093;
+    padding: 20px;
+}

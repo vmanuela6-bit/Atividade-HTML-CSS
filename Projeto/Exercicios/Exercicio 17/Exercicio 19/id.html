@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Bull Pink - Identificando Elementos com ID</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Arial Black', sans-serif;
+            background-color: #fff0f5;
+            margin: 0;
+            padding: 0;
+        }
+
+        #topo {
+            height: 0;
+            position: absolute;
+            top: 0;
+        }
+
+        .menu-fixo {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: #ffb6c1;
+            border-bottom: 2px solid #ff69b4;
+            padding: 15px 0;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        .menu-fixo a {
+            color: #4a0026;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 0 15px;
+            text-transform: uppercase;
+            font-size: 13px;
+        }
+
+        .menu-fixo a:hover {
+            color: #ff1493;
+        }
+
+        .conteudo {
+            margin-top: 60px;
+            padding: 20px;
+        }
+
+        .secao {
+            min-height: 600px;
+            margin-bottom: 20px;
+            padding: 40px 20px;
+            border-radius: 8px;
+            color: #4a0026;
+        }
+
+        .secao p {
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+            line-height: 1.6;
+        }
+
+        #historia {
+            background-color: #ffe4e1;
+            border: 2px solid #db7093;
+        }
+
+        #produtos {
+            background-color: #ffc0cb;
+            border: 2px solid #ff1493;
+        }
+
+        #formula1 {
+            background-color: #ffe4e1;
+            border: 2px solid #db7093;
+        }
+
+        #eventos {
+            background-color: #ffc0cb;
+            border: 2px solid #ff1493;
+        }
+
+        .botao-topo {
+            display: inline-block;
+            margin-top: 30px;
+            background-color: #ff69b4;
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        .botao-topo:hover {
+            background-color: #ff1493;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="topo"></div>
+
+    <nav class="menu-fixo">
+        <a href="#historia">História</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#formula1">Fórmula 1</a>
+        <a href="#eventos">Eventos</a>
+    </nav>
+
+    <div class="conteudo">
+
+        <section id="historia" class="secao">
+            <h2>HISTÓRIA DA MARCA</h2>
+            <p>Inspirado por bebidas energéticas funcionais do Extremo Oriente, Dietrich Mateschitz fundou a Red Bull no meio dos anos 1980. Ele desenvolveu não apenas um novo produto, mas um conceito de marketing totalmente único.</p>
+            <p>Em 1987, a marca lançou oficialmente o seu produto no mercado austríaco, criando uma categoria de mercado completamente nova no ocidente.</p>
+            <a href="#topo" class="botao-topo">Voltar ao topo ↑</a>
+        </section>
+
+        <section id="produtos" class="secao">
+            <h2>PRODUTOS E SABORES</h2>
+            <p>A linha de produtos Red Bull foi feita para momentos de alta demanda de energia, seja no trabalho, nos estudos, praticando esportes ou jogando videogame.</p>
+            <p>Hoje a marca conta com a versão tradicional, opções sem açúcar e as edições especiais que trazem misturas de frutas tropicais, açaí, melancia e morango.</p>
+            <a href="#topo" class="botao-topo">Voltar ao topo ↑</a>
+        </section>
+
+        <section id="formula1" class="secao">
+            <h2>RED BULL RACING</h2>
+            <p>A Red Bull Racing entrou no grid da Fórmula 1 para quebrar paradigmas e se tornou uma das equipes mais vitoriosas e dominantes da história recente do esporte a motor.</p>
+            <p>Com títulos mundiais de pilotos e construtores, a equipe foca em engenharia extrema, estratégias rápidas no pit stop e formação de jovens talentos das pistas.</p>
+            <a href="#topo" class="botao-topo">Voltar ao topo ↑</a>
+        </section>
+
+        <section id="eventos" class="secao">
+            <h2>ESPORTES RADICAIS E EVENTOS</h2>
+            <p>Muito além do automobilismo, a marca assina eventos mundiais icônicos de esportes radicais, saltos de penhascos, skate de rua e competições de dança urbana.</p>
+            <p>Projetos históricos como o salto do espaço na missão Red Bull Stratos provam o lema de desafiar todos os limites humanos e físicos possíveis.</p>
+            <a href="#topo" class="botao-topo">Voltar ao topo ↑</a>
+        </section>
+
+    </div>
+
+</body>
+</html>

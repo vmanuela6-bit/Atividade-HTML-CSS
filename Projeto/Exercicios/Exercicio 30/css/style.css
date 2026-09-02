@@ -1,0 +1,215 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff0f5;
+    color: #4a0026;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.menu-navegacao {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffb6c1;
+    border-bottom: 2px solid #ff69b4;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.logo-texto {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 18px;
+    color: #4a0026;
+    letter-spacing: 1px;
+}
+
+.menu-navegacao nav a {
+    color: #4a0026;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 13px;
+    margin-left: 20px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.menu-navegacao nav a:hover, .menu-navegacao nav a.active {
+    background-color: #ff69b4;
+    color: white;
+}
+
+main {
+    margin-top: 60px;
+    flex: 1;
+}
+
+.conteudo-paginas {
+    max-width: 800px;
+    margin: 80px auto 40px auto;
+    padding: 0 20px;
+}
+
+.banner-principal {
+    background-image: linear-gradient(rgba(74, 0, 38, 0.5), rgba(74, 0, 38, 0.5)), url('https://picsum.photos');
+    background-size: cover;
+    background-position: center;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.conteudo-banner {
+    color: white;
+    padding: 20px;
+}
+
+.conteudo-banner h1 {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 42px;
+    margin: 0 0 15px 0;
+}
+
+.conteudo-banner p {
+    font-size: 18px;
+    margin: 0 0 25px 0;
+}
+
+.conteudo-secao {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.conteudo-secao h2, .conteudo-secao h1 {
+    font-family: 'Arial Black', sans-serif;
+    text-transform: uppercase;
+    color: #ff1493;
+    border-bottom: 2px solid #ff69b4;
+    padding-bottom: 8px;
+}
+
+.grid-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card-produto {
+    background-color: #ffe4e1;
+    border: 2px solid #db7093;
+    border-radius: 8px;
+    padding: 20px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.card-produto h3 {
+    margin-top: 0;
+    color: #c71585;
+}
+
+.btn-interativo {
+    font-family: 'Arial Black', sans-serif;
+    font-size: 12px;
+    text-transform: uppercase;
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-interativo:hover {
+    background-color: #ff1493;
+}
+
+.lista-ingredientes {
+    background-color: white;
+    border: 1px solid #ffb6c1;
+    border-radius: 6px;
+    padding: 20px 20px 20px 40px;
+    line-height: 1.8;
+}
+
+.tabela-dados {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: white;
+}
+
+.tabela-dados th, .tabela-dados td {
+    border: 1px solid #ffb6c1;
+    padding: 12px;
+    text-align: left;
+}
+
+.tabela-dados th {
+    background-color: #ffe4e1;
+    font-weight: bold;
+}
+
+.container-formulario {
+    background-color: #ffe4e1;
+    border: 2px solid #db7093;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 25px;
+}
+
+.campo-grupo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo-grupo label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.campo-grupo input, .campo-grupo textarea {
+    padding: 10px;
+    border: 1px solid #ffb6c1;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+}
+
+.links-externos-p {
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+.links-externos-p a {
+    color: #ff1493;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.links-externos-p a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #ffb6c1;
+    border-top: 2px solid #ff69b4;
+    text-align: center;
+    padding: 15px;
+    font-size: 13px;
+}

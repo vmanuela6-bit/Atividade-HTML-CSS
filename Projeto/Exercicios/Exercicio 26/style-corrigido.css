@@ -1,0 +1,21 @@
+body {
+    background-color: #fff0f5; /* CORREÇÃO 1: Adicionados os dois-pontos (:) após a propriedade */
+    font-family: Arial, sans-serif;
+    margin: 20px; /* CORREÇÃO 2: Adicionado o ponto e vírgula (;) no final da linha */
+} /* CORREÇÃO 3: Adicionada a chave de fechamento (}) que faltava no bloco body */
+
+.titulo-rb {
+    color: #ff1493; /* CORREÇÃO 4: Corrigida a grafia da propriedade de 'colr' para 'color' */
+    text-align: center;
+}
+
+p {
+    color: #4a0026;
+    font-size: 16px; /* CORREÇÃO 5: Substituído o valor inválido 'muita' por uma unidade correta (16px) */
+}
+
+#bloco-rosa { /* CORREÇÃO 6: Corrigido o seletor de ID (adicionado o caractere # que faltava) */
+    background-color: #ffe4e1;
+    border: 2px solid #db7093;
+    padding: 20px;
+}

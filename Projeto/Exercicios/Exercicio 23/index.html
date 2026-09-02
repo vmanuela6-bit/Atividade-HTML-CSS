@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha primeira estilização com CSS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .explicacao-interna {
+            background-color: #ffcad4;
+            border: 1px dashed #ff477e;
+            padding: 10px;
+            margin-top: 15px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Estilização com CSS</h1>
+    
+    <p class="subtitulo">Conectando folhas de estilo externas, internas e inline.</p>
+
+    <div class="container-desafio">
+        <h2>Desafio: Entendendo os Tipos de CSS</h2>
+        
+        <p><strong>CSS Externo (Arquivo style.css):</strong> Estiliza o fundo da página, o título principal, este bloco container e os alinhamentos gerais.</p>
+        
+        <p class="explicacao-interna"><strong>CSS Interno (Tag style no head):</strong> Este bloco específico usa CSS interno. Serve para estilizar elementos de uma única página sem mexer no arquivo global.</p>
+        
+        <p style="background-color: #ff85a1; color: white; padding: 10px; border-radius: 4px; font-weight: bold;">
+            <strong>CSS Inline (Atributo style no elemento):</strong> Este bloco usa CSS inline diretamente na tag HTML. Ele tem a maior prioridade de todas, mas deve ser usado com moderação.
+        </p>
+    </div>
+
+</body>
+</html>

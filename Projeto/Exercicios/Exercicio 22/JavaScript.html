@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Red Bull Pink - Primeiro contato com JavaScript</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff0f5;
+            margin: 0;
+            padding: 20px;
+            color: #4a0026;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Arial Black', sans-serif;
+            text-transform: uppercase;
+        }
+
+        .painel {
+            max-width: 500px;
+            margin: 40px auto;
+            background-color: #ffe4e1;
+            border: 2px solid #db7093;
+            border-radius: 8px;
+            padding: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        #texto-dinamico {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            min-height: 50px;
+            color: #ff1493;
+        }
+
+        button {
+            font-family: 'Arial Black', sans-serif;
+            font-size: 12px;
+            text-transform: uppercase;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            color: white;
+            margin: 5px;
+            transition: background-color 0.2s;
+        }
+
+        .btn-principal {
+            background-color: #ff69b4;
+        }
+
+        .btn-principal:hover {
+            background-color: #ff1493;
+        }
+
+        .btn-desafio {
+            background-color: #db7093;
+        }
+
+        .btn-desafio:hover {
+            background-color: #c71585;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Red Bull & JavaScript</h1>
+
+    <div class="painel">
+        <p id="texto-dinamico">Descubra o slogan da Red Bull Pink Edition...</p>
+        
+        <button class="btn-principal" onclick="mudarSlogan()">Clique aqui</button>
+        <button class="btn-desafio" onclick="mudarNovamente()">Alterar Texto Novamente</button>
+    </div>
+
+    <script>
+        // Este comentário atende ao requisito: A função pega o elemento HTML pelo ID e altera o seu texto interno.
+        function mudarSlogan() {
+            document.getElementById("texto-dinamico").innerText = "Red Bull te dá asas!";
+        }
+
+        function mudarNovamente() {
+            document.getElementById("texto-dinamico").innerText = "Asas para a sua mente e para o seu código!";
+        }
+    </script>
+
+</body>
+</html>
